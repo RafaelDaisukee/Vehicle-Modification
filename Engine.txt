@@ -1,0 +1,10 @@
+Stock Engine,0,4,Inline,105
+V6 Turbo,1500000,6,V6,320
+Inline-4 Turbo,800000,4,Inline,210V1 Street,1500,4,Inline,180
+V2 Sport,3200,4,Inline Turbo,260
+V3 Turbo,5500,6,Inline,380
+V4 Muscle,7200,8,V8,460
+V5 SuperCharge,9500,8,V8 Supercharged,580
+R6 TrackPro,13000,6,Flat6,620
+R8 Hyper,20000,10,V10,750
+X12 Ultimate,30000,12,V12,950

@@ -1,0 +1,10 @@
+Dual Stainless,Stainless,175000
+Single Race,Carbon,220000
+Sport Classic,Steel,95000StreetFlow,Single,600
+DualStrike,Dual,1200
+CarbonRage,Dual Carbon,1800
+ThunderPipe,Single Titanium,1500
+Vortex X,Dual Titanium,2200
+NightRoar,Quad,3000
+ShadowCarbon,Single Carbon,1700
+Racing Howl,Open Pipe,2500

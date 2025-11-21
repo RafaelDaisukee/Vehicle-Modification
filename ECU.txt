@@ -1,0 +1,8 @@
+Stage1 ECU,200000,8
+Stage2 ECU,350000,15
+Race ECU,600000,25Basic ECU,600,5
+SportTune ECU,1500,10
+RacePro ECU,3000,18
+UltraTech ECU,4500,25
+NightChip V2,5200,30
+HyperFlux ECU,7000,40

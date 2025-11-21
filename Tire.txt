@@ -1,0 +1,9 @@
+Sport Tire,150000
+Normal Road Tire,75000
+Offroad Tire,125000Street Grip,500
+Sport Max,1200
+Racing Slick,2500
+Drift Pro,1800
+Offroad Beast,1600
+Ultra Grip X,3200
+NightRunner,2100

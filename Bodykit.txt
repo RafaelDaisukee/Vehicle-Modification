@@ -1,0 +1,10 @@
+Wide Body,250000
+Aero Kit,180000
+Street Kit,120000Street Basic,800
+Aero Sport,1500
+Widebody Kit,3000
+Drift Style,2000
+Offroad Armor,2500
+Carbon Edge,3500
+NightHunter,4200
+Phantom Aero,5000
